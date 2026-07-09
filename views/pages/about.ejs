@@ -1,0 +1,109 @@
+<section class="section about-hero section--black">
+  <div class="container">
+    <p class="eyebrow" data-reveal>Our story</p>
+    <h1 data-reveal>Built by people who'd rather over-engineer than oversell.</h1>
+  </div>
+</section>
+
+<section class="section section--black">
+  <div class="container split">
+    <div class="split__media" data-image-reveal>
+      <img src="/images/about-story.jpg" alt="Founders reviewing solar array blueprints on site" loading="lazy" />
+      <!-- Unsplash-style: two people reviewing blueprints outdoors next to a solar installation -->
+    </div>
+    <div class="split__text" data-reveal>
+      <p class="eyebrow">How we started</p>
+      <p class="split__lede">
+        Solstice started in a garage in Boulder in 2016, with three people and one used van.
+      </p>
+      <p class="split__quote">"Every quote we saw was either a spreadsheet or a sales script — never an actual engineering plan."</p>
+      <p>
+        Our founder, Elena Marsh, spent a decade building utility-scale solar farms before she
+        noticed the gap: homeowners and small businesses were getting the sales pitch, not the
+        rigor. Solstice was built to close that gap — bringing utility-grade engineering down to
+        a single rooftop.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--charcoal">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow">Milestones</p>
+        <h2>Nine years, one roof at a time.</h2>
+      </div>
+    </div>
+
+    <div class="timeline" data-reveal-group>
+      <% milestones.forEach(function(m) { %>
+        <div class="timeline__item">
+          <p class="timeline__year"><%= m.year %></p>
+          <h3 class="timeline__title"><%= m.title %></h3>
+          <p class="timeline__desc"><%= m.description %></p>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow eyebrow--light">What we believe</p>
+        <h2>Four principles behind every install.</h2>
+      </div>
+    </div>
+
+    <div class="values-grid" data-reveal-group>
+      <% values.forEach(function(v) { %>
+        <div class="value-item">
+          <span class="value-item__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/></svg>
+          </span>
+          <div>
+            <h3 class="value-item__title"><%= v.title %></h3>
+            <p class="value-item__desc"><%= v.description %></p>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<section class="section section--black">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow">The team</p>
+        <h2>The people behind the panels.</h2>
+      </div>
+    </div>
+
+    <div class="team-grid" data-reveal-group>
+      <% team.forEach(function(person) { %>
+        <div class="team-card">
+          <img src="<%= person.image %>" alt="<%= person.name %>, <%= person.role %>" loading="lazy" />
+          <div class="team-card__info">
+            <p class="team-card__name"><%= person.name %></p>
+            <p class="team-card__role"><%= person.role %></p>
+            <p class="team-card__bio"><%= person.bio %></p>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<section class="section section--black cta-section">
+  <div class="cta-section__glow"></div>
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center" data-reveal>Join 12,000+ households</p>
+    <h2 data-reveal>Curious what your roof <em>could</em> do?</h2>
+    <a href="/contact" class="btn btn--primary btn--lg magnetic" data-reveal>
+      <span>Get a Free Quote</span>
+    </a>
+  </div>
+</section>

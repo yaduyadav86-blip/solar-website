@@ -1,0 +1,231 @@
+<section class="hero">
+  <div class="hero__bg">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <!-- Fallback/enrichment layer: Unsplash-style — wide shot of solar panel field at golden hour, warm haze -->
+  </div>
+
+  <div class="hero__top">
+    <p class="eyebrow" data-hero-fade>Residential &amp; Commercial Solar</p>
+  </div>
+
+  <div class="hero__content">
+    <h1 class="hero__headline">
+      <span class="line"><span class="word">Power</span></span>
+      <span class="line"><span class="word">Beyond</span></span>
+      <span class="line"><span class="word">Tomorrow</span></span>
+    </h1>
+
+    <div class="hero__sub">
+      <p class="hero__body" data-hero-fade>
+        We design, install, and monitor solar systems engineered around your exact roof, your exact
+        usage, and your exact goals — not a one-size-fits-all package.
+      </p>
+      <a href="/contact" class="btn btn--primary btn--lg magnetic" data-hero-fade>
+        <span>Get a Free Quote</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span class="scroll-cue__line"></span>
+    Scroll
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="marquee__track">
+    <span class="marquee__item">500MW+ Installed</span>
+    <span class="marquee__item">12,000 Homes Powered</span>
+    <span class="marquee__item">98% Client Satisfaction</span>
+    <span class="marquee__item">25-Year Warranty</span>
+    <span class="marquee__item">500MW+ Installed</span>
+    <span class="marquee__item">12,000 Homes Powered</span>
+    <span class="marquee__item">98% Client Satisfaction</span>
+    <span class="marquee__item">25-Year Warranty</span>
+  </div>
+</div>
+
+<section class="section section--black">
+  <div class="container split">
+    <div class="split__text" data-reveal>
+      <p class="eyebrow">Who we are</p>
+      <p class="split__lede">
+        Solstice was founded on a simple frustration: solar quotes that felt like used-car sales,
+        systems sized off a spreadsheet instead of a roof.
+      </p>
+      <p class="split__quote">"We engineer every array like it's going on our own house."</p>
+      <p>
+        Since 2016 we've installed over 500 megawatts of residential and commercial solar across
+        eleven states — each system modeled against real shading data, real utility rates, and a
+        25-year performance guarantee we actually stand behind.
+      </p>
+    </div>
+    <div class="split__media" data-image-reveal>
+      <img src="/images/about-intro.jpg" alt="Installer securing solar panel on a residential rooftop at sunrise" loading="lazy" />
+      <!-- Unsplash-style: close-up of hands installing solar panel, warm morning light -->
+    </div>
+  </div>
+</section>
+
+<section class="section section--charcoal" id="services">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow">What we do</p>
+        <h2>Four ways we put the sun to work.</h2>
+      </div>
+      <p class="section-head__side">
+        From a single rooftop to a full campus, every service is designed, installed, and
+        supported by our own in-house team.
+      </p>
+    </div>
+  </div>
+
+  <div class="service-cards">
+    <% services.forEach(function(service) { %>
+      <a href="/services#<%= service.slug %>" class="service-card" data-reveal>
+        <span class="service-card__number"><%= service.number %></span>
+        <span>
+          <span class="service-card__name"><%= service.name %></span>
+          <span class="service-card__short"><%= service.short %></span>
+        </span>
+        <span class="service-card__arrow">↗</span>
+        <span class="service-card__media">
+          <img src="<%= service.image %>" alt="" loading="lazy" />
+        </span>
+      </a>
+    <% }); %>
+  </div>
+</section>
+
+<section class="section section--black">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2>From consultation to full power in four steps.</h2>
+      </div>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="process-step__line-fill"></div>
+        <span class="process-step__number">01</span>
+        <div>
+          <h3 class="process-step__title">Site Assessment</h3>
+          <p class="process-step__body">We model your roof's geometry, shading, and your last 12 months of utility bills to size a system that matches your actual usage.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-step__line-fill"></div>
+        <span class="process-step__number">02</span>
+        <div>
+          <h3 class="process-step__title">Custom Design</h3>
+          <p class="process-step__body">Our engineers produce a full electrical and structural plan, permit-ready, with production estimates down to the kWh.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-step__line-fill"></div>
+        <span class="process-step__number">03</span>
+        <div>
+          <h3 class="process-step__title">Installation</h3>
+          <p class="process-step__body">Our own certified crews — not subcontractors — complete most residential installs in one to three days.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-step__line-fill"></div>
+        <span class="process-step__number">04</span>
+        <div>
+          <h3 class="process-step__title">Monitoring &amp; Support</h3>
+          <p class="process-step__body">Once you're live, our monitoring platform watches performance around the clock for the next 25 years.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow eyebrow--light">Featured work</p>
+        <h2>Projects powering real homes and businesses.</h2>
+      </div>
+      <a href="/projects" class="btn btn--outline">
+        <span>View All Projects</span>
+      </a>
+    </div>
+
+    <div class="project-gallery" data-reveal-group>
+      <% projects.forEach(function(project) { %>
+        <a href="/projects/<%= project.slug %>" data-cursor-hover>
+          <div class="project-card">
+            <img src="<%= project.image %>" alt="<%= project.title %> — <%= project.location %>" loading="lazy" />
+            <div class="project-card__overlay">
+              <span class="project-card__tag"><%= project.category %></span>
+              <span class="project-card__title"><%= project.title %></span>
+              <span class="project-card__loc"><%= project.location %></span>
+            </div>
+          </div>
+        </a>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<section class="section section--black">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow">Our impact</p>
+        <h2>Numbers we check every morning.</h2>
+      </div>
+    </div>
+
+    <div class="stats-grid" data-reveal-group>
+      <% stats.forEach(function(stat) { %>
+        <div class="stat">
+          <div class="stat__value">
+            <span data-counter="<%= stat.value %>">0</span><span class="suffix"><%= stat.suffix %></span>
+          </div>
+          <p class="stat__label"><%= stat.label %></p>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<section class="section section--charcoal">
+  <div class="container">
+    <p class="eyebrow" data-reveal>What clients say</p>
+    <div class="testimonial-slider" data-reveal>
+      <% testimonials.forEach(function(t, i) { %>
+        <div class="testimonial-slide <%= i === 0 ? 'is-active' : '' %>">
+          <blockquote>"<%= t.quote %>"</blockquote>
+          <cite><%= t.name %> — <%= t.location %></cite>
+        </div>
+      <% }); %>
+
+      <div class="testimonial-nav">
+        <button type="button" data-testimonial-prev aria-label="Previous testimonial">←</button>
+        <button type="button" data-testimonial-next aria-label="Next testimonial">→</button>
+        <div class="testimonial-dots">
+          <% testimonials.forEach(function(t, i) { %>
+            <span class="<%= i === 0 ? 'is-active' : '' %>"></span>
+          <% }); %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--black cta-section">
+  <div class="cta-section__glow"></div>
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center" data-reveal>Ready when you are</p>
+    <h2 data-reveal>Let's find out what your roof <em>could</em> be earning.</h2>
+    <a href="/contact" class="btn btn--primary btn--lg magnetic" data-reveal>
+      <span>Get a Free Quote</span>
+    </a>
+  </div>
+</section>

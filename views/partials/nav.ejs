@@ -1,0 +1,38 @@
+<header class="site-nav" id="siteNav">
+  <div class="site-nav__row">
+    <a href="/" class="site-nav__logo" aria-label="Solstice Solar — home">
+      <span class="site-nav__logo-mark">SOLSTICE</span>
+    </a>
+
+    <nav class="site-nav__links" aria-label="Primary">
+      <a href="/about" class="<%= currentPath === '/about' ? 'is-active' : '' %>"><span>About</span></a>
+      <a href="/services" class="<%= currentPath === '/services' ? 'is-active' : '' %>"><span>Services</span></a>
+      <a href="/projects" class="<%= currentPath.startsWith('/projects') ? 'is-active' : '' %>"><span>Projects</span></a>
+      <a href="/contact" class="<%= currentPath === '/contact' ? 'is-active' : '' %>"><span>Contact</span></a>
+    </nav>
+
+    <div class="site-nav__actions">
+      <a href="/contact" class="btn btn--outline btn--sm site-nav__cta">
+        <span>Get a Quote</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-menu__links" aria-label="Mobile">
+    <a href="/" data-index="00">Home</a>
+    <a href="/about" data-index="01">About</a>
+    <a href="/services" data-index="02">Services</a>
+    <a href="/projects" data-index="03">Projects</a>
+    <a href="/contact" data-index="04">Contact</a>
+  </nav>
+  <div class="mobile-menu__footer">
+    <a href="tel:+18005550142">+1 (800) 555-0142</a>
+    <a href="mailto:hello@solsticesolar.com">hello@solsticesolar.com</a>
+  </div>
+</div>

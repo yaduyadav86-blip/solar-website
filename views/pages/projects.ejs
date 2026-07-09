@@ -1,0 +1,47 @@
+<section class="section about-hero section--black" style="padding-bottom: var(--space-lg);">
+  <div class="container">
+    <p class="eyebrow" data-reveal>Portfolio</p>
+    <h1 data-reveal>Every roof tells a different story.</h1>
+  </div>
+</section>
+
+<section class="section section--black" style="padding-top: var(--space-lg);">
+  <div class="container">
+    <div class="projects-toolbar" data-reveal>
+      <div class="filter-tabs">
+        <button type="button" class="is-active" data-filter="all">All Projects</button>
+        <button type="button" data-filter="residential">Residential</button>
+        <button type="button" data-filter="commercial">Commercial</button>
+      </div>
+      <p style="color: var(--color-white-60); font-size: var(--fs-small);"><%= projects.length %> projects</p>
+    </div>
+
+    <div class="masonry-grid" data-reveal-group>
+      <% projects.forEach(function(project) { %>
+        <div class="project-card-wrap" data-project-category="<%= project.category %>">
+          <a href="/projects/<%= project.slug %>" data-cursor-hover>
+            <div class="project-card">
+              <img src="<%= project.image %>" alt="<%= project.title %> — <%= project.location %>" loading="lazy" />
+              <div class="project-card__overlay">
+                <span class="project-card__tag"><%= project.category %></span>
+                <span class="project-card__title"><%= project.title %></span>
+                <span class="project-card__loc"><%= project.location %></span>
+              </div>
+            </div>
+          </a>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<section class="section section--black cta-section">
+  <div class="cta-section__glow"></div>
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center" data-reveal>Your project, next</p>
+    <h2 data-reveal>Let's design something worth featuring.</h2>
+    <a href="/contact" class="btn btn--primary btn--lg magnetic" data-reveal>
+      <span>Start Your Project</span>
+    </a>
+  </div>
+</section>

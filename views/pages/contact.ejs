@@ -1,0 +1,85 @@
+<section class="section about-hero section--black" style="padding-bottom: var(--space-lg);">
+  <div class="container">
+    <p class="eyebrow" data-reveal>Get in touch</p>
+    <h1 data-reveal>Tell us about your roof.</h1>
+    <p style="color: var(--color-white-60); font-size: var(--fs-body-lg); max-width: 52ch; margin-top: var(--space-md);" data-reveal>
+      Free consultation, no pressure. We'll follow up within one business day with next steps —
+      or tell you honestly if solar isn't a fit yet.
+    </p>
+  </div>
+</section>
+
+<section class="section section--black" style="padding-top: var(--space-lg);">
+  <div class="container contact-layout">
+    <div data-reveal>
+      <% if (typeof submitted !== 'undefined' && submitted) { %>
+        <div class="form-success">
+          <strong>Thanks — your request is in.</strong>
+          <p style="margin-top: var(--space-2xs); color: var(--color-white-60);">A member of our team will reach out within one business day.</p>
+        </div>
+      <% } %>
+
+      <form action="/contact" method="POST" novalidate>
+        <div class="field">
+          <input type="text" id="name" name="name" placeholder=" " required />
+          <label for="name">Full name</label>
+          <span class="field__line"></span>
+        </div>
+
+        <div class="field">
+          <input type="email" id="email" name="email" placeholder=" " required />
+          <label for="email">Email address</label>
+          <span class="field__line"></span>
+        </div>
+
+        <div class="field">
+          <input type="tel" id="phone" name="phone" placeholder=" " />
+          <label for="phone">Phone number</label>
+          <span class="field__line"></span>
+        </div>
+
+        <div class="field">
+          <select id="interest" name="interest">
+            <option value="" disabled selected>&nbsp;</option>
+            <option value="residential">Residential Solar</option>
+            <option value="commercial">Commercial Solar</option>
+            <option value="battery">Battery Storage</option>
+            <option value="maintenance">Maintenance</option>
+            <option value="other">Not sure yet</option>
+          </select>
+          <label for="interest">I'm interested in</label>
+          <span class="field__line"></span>
+        </div>
+
+        <div class="field">
+          <textarea id="message" name="message" placeholder=" " rows="4"></textarea>
+          <label for="message">Anything else we should know?</label>
+          <span class="field__line"></span>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--lg magnetic"><span>Send Request</span></button>
+      </form>
+    </div>
+
+    <div class="contact-info" data-reveal>
+      <div class="contact-info__block">
+        <h3>Call or Email</h3>
+        <p><a href="tel:+18005550142">+1 (800) 555-0142</a></p>
+        <p><a href="mailto:hello@solsticesolar.com">hello@solsticesolar.com</a></p>
+      </div>
+      <div class="contact-info__block">
+        <h3>Visit</h3>
+        <p>142 Harbor Light Ave<br />Boulder, CO 80301</p>
+      </div>
+      <div class="contact-info__block">
+        <h3>Hours</h3>
+        <p>Monday – Friday, 8am – 6pm MT</p>
+      </div>
+      <div class="contact-map">
+        <img src="/images/contact-map.jpg" alt="Map showing Solstice Solar office location in Boulder, Colorado" loading="lazy" />
+        <!-- Unsplash-style / map embed: stylized dark map tile of Boulder, CO -->
+        <span class="contact-map__pin" aria-hidden="true"></span>
+      </div>
+    </div>
+  </div>
+</section>

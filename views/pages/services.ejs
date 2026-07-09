@@ -1,0 +1,110 @@
+<section class="section about-hero section--black">
+  <div class="container">
+    <p class="eyebrow" data-reveal>Services</p>
+    <h1 data-reveal>Every service, engineered — not templated.</h1>
+  </div>
+</section>
+
+<section class="section section--black" style="padding-top:0;">
+  <div class="container services-layout">
+    <nav class="services-sidenav" aria-label="Service sections">
+      <% services.forEach(function(service, i) { %>
+        <a href="#<%= service.slug %>" class="<%= i === 0 ? 'is-active' : '' %>"><%= service.number %> — <%= service.name %></a>
+      <% }); %>
+      <a href="#compare">Compare</a>
+      <a href="#calculator">Calculator</a>
+    </nav>
+
+    <div class="services-list">
+      <% services.forEach(function(service, i) { %>
+        <article class="service-detail" id="<%= service.slug %>">
+          <p class="eyebrow"><%= service.number %></p>
+          <h2 data-reveal><%= service.name %></h2>
+          <div class="service-detail__grid" data-reveal>
+            <div>
+              <p class="split__lede" style="font-size: var(--fs-body-lg); font-family: var(--font-body); font-weight: 400; color: var(--color-white-60);"><%= service.description %></p>
+              <ul class="service-detail__features">
+                <% service.features.forEach(function(f) { %>
+                  <li><%= f %></li>
+                <% }); %>
+              </ul>
+              <a href="/contact" class="btn btn--outline" style="margin-top: var(--space-lg);"><span>Ask About This</span></a>
+            </div>
+            <div class="service-detail__media">
+              <img src="<%= service.image %>" alt="<%= service.name %> installation" loading="lazy" />
+            </div>
+          </div>
+        </article>
+      <% }); %>
+
+      <article class="service-detail" id="compare">
+        <p class="eyebrow">Which fits you</p>
+        <h2 data-reveal>Residential vs. Commercial</h2>
+        <div style="overflow-x:auto; margin-top: var(--space-lg);" data-reveal>
+          <table class="compare-table">
+            <thead>
+              <tr><th>&nbsp;</th><th>Residential</th><th>Commercial</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Typical system size</th><td>5–15 kW</td><td>100 kW–5 MW+</td></tr>
+              <tr><th scope="row">Install timeline</th><td>1–3 days</td><td>2–10 weeks</td></tr>
+              <tr><th scope="row">Financing options</th><td class="yes">Cash, loan, lease</td><td class="yes">Cash, PPA, tax equity</td></tr>
+              <tr><th scope="row">Monitoring included</th><td class="yes">Yes</td><td class="yes">Yes, with alerts</td></tr>
+              <tr><th scope="row">Battery backup</th><td class="yes">Optional</td><td class="yes">Optional, load-matched</td></tr>
+              <tr><th scope="row">Warranty</th><td>25 years</td><td>25 years</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="service-detail" id="calculator" style="border-bottom:none;">
+        <p class="eyebrow">Estimate your savings</p>
+        <h2 data-reveal>See what solar could save you.</h2>
+        <div class="calc-layout" data-reveal>
+          <div>
+            <p style="color: var(--color-white-60); font-size: var(--fs-body); max-width: 42ch;">
+              Adjust your average monthly bill and local sun exposure to get a rough estimate of
+              system size, annual savings, and payback period. Final numbers depend on your roof,
+              shading, and local utility rates — this is a starting point, not a quote.
+            </p>
+          </div>
+          <div class="calculator" data-calculator>
+            <div class="calculator__row">
+              <label for="calcBill">Average monthly bill <output data-calc-bill-out>$180/mo</output></label>
+              <input type="range" id="calcBill" min="60" max="600" step="10" value="180" data-calc-bill />
+            </div>
+            <div class="calculator__row">
+              <label for="calcSun">Average daily sun hours <output data-calc-sun-out>5 hrs/day</output></label>
+              <input type="range" id="calcSun" min="3" max="7" step="0.5" value="5" data-calc-sun />
+            </div>
+            <div class="calculator__results">
+              <div>
+                <p class="calculator__result-value" data-calc-system>—</p>
+                <p class="calculator__result-label">Est. System Size</p>
+              </div>
+              <div>
+                <p class="calculator__result-value" data-calc-savings>—</p>
+                <p class="calculator__result-label">Est. Annual Savings</p>
+              </div>
+              <div>
+                <p class="calculator__result-value" data-calc-payback>—</p>
+                <p class="calculator__result-label">Est. Payback Period</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--black cta-section">
+  <div class="cta-section__glow"></div>
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center" data-reveal>Free, no-pressure consultation</p>
+    <h2 data-reveal>Not sure which service fits? Ask us.</h2>
+    <a href="/contact" class="btn btn--primary btn--lg magnetic" data-reveal>
+      <span>Talk to Our Team</span>
+    </a>
+  </div>
+</section>

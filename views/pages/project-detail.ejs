@@ -1,0 +1,76 @@
+<section class="section project-hero section--black">
+  <div class="container">
+    <p class="eyebrow" data-reveal><a href="/projects" style="color:inherit;">Projects</a> / <%= project.category %></p>
+    <h1 data-reveal><%= project.title %></h1>
+    <p style="color: var(--color-white-60); font-size: var(--fs-body-lg); max-width: 60ch; margin-top: var(--space-md);" data-reveal><%= project.summary %></p>
+
+    <div class="project-hero__media" data-image-reveal>
+      <img src="<%= project.image %>" alt="<%= project.title %> — <%= project.location %>" loading="lazy" />
+    </div>
+
+    <div class="project-specs" data-reveal-group>
+      <div>
+        <p class="project-spec__label">Location</p>
+        <p class="project-spec__value"><%= project.location %></p>
+      </div>
+      <div>
+        <p class="project-spec__label">Capacity</p>
+        <p class="project-spec__value"><%= project.capacity %></p>
+      </div>
+      <div>
+        <p class="project-spec__label">Panels</p>
+        <p class="project-spec__value"><%= project.panels %></p>
+      </div>
+      <div>
+        <p class="project-spec__label">Result</p>
+        <p class="project-spec__value"><%= project.savings %></p>
+      </div>
+    </div>
+
+    <% if (project.gallery && project.gallery.length > 1) { %>
+      <div class="project-gallery-strip" data-reveal-group>
+        <% project.gallery.forEach(function(img) { %>
+          <img src="<%= img %>" alt="<%= project.title %> detail view" loading="lazy" />
+        <% }); %>
+      </div>
+    <% } %>
+  </div>
+</section>
+
+<% if (related && related.length) { %>
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div>
+        <p class="eyebrow eyebrow--light">More like this</p>
+        <h2>Related projects.</h2>
+      </div>
+    </div>
+    <div class="project-gallery" style="grid-template-columns: repeat(<%= related.length %>, 1fr);" data-reveal-group>
+      <% related.forEach(function(p) { %>
+        <a href="/projects/<%= p.slug %>" data-cursor-hover>
+          <div class="project-card">
+            <img src="<%= p.image %>" alt="<%= p.title %>" loading="lazy" />
+            <div class="project-card__overlay">
+              <span class="project-card__tag"><%= p.category %></span>
+              <span class="project-card__title"><%= p.title %></span>
+              <span class="project-card__loc"><%= p.location %></span>
+            </div>
+          </div>
+        </a>
+      <% }); %>
+    </div>
+  </div>
+</section>
+<% } %>
+
+<section class="section section--black cta-section">
+  <div class="cta-section__glow"></div>
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center" data-reveal>Like what you see?</p>
+    <h2 data-reveal>Your roof could be next.</h2>
+    <a href="/contact" class="btn btn--primary btn--lg magnetic" data-reveal>
+      <span>Get a Free Quote</span>
+    </a>
+  </div>
+</section>

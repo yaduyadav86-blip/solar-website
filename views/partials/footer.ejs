@@ -1,0 +1,65 @@
+<footer class="site-footer">
+  <div class="site-footer__top">
+    <div class="site-footer__intro">
+      <p class="eyebrow">Let's talk about your roof</p>
+      <h2 class="site-footer__headline">Ready to power <em>beyond</em> tomorrow?</h2>
+      <a href="/contact" class="btn btn--primary btn--lg magnetic">
+        <span>Get a Free Quote</span>
+      </a>
+    </div>
+
+    <form class="newsletter" action="/contact" method="POST">
+      <p class="eyebrow">Stay in the loop</p>
+      <label for="newsletterEmail" class="sr-only">Email address</label>
+      <div class="newsletter__field">
+        <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required />
+        <button type="submit" aria-label="Subscribe">→</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="site-footer__grid">
+    <div class="site-footer__col site-footer__col--brand">
+      <span class="site-footer__wordmark">SOLSTICE</span>
+      <p>Premium solar design, installation, and monitoring for homes and businesses nationwide.</p>
+    </div>
+
+    <div class="site-footer__col">
+      <p class="eyebrow">Sitemap</p>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/services">Services</a>
+      <a href="/projects">Projects</a>
+      <a href="/contact">Contact</a>
+    </div>
+
+    <div class="site-footer__col">
+      <p class="eyebrow">Services</p>
+      <a href="/services#residential-solar">Residential Solar</a>
+      <a href="/services#commercial-solar">Commercial Solar</a>
+      <a href="/services#battery-storage">Battery Storage</a>
+      <a href="/services#maintenance">Maintenance</a>
+    </div>
+
+    <div class="site-footer__col">
+      <p class="eyebrow">Contact</p>
+      <a href="tel:+18005550142">+1 (800) 555-0142</a>
+      <a href="mailto:hello@solsticesolar.com">hello@solsticesolar.com</a>
+      <p class="site-footer__address">142 Harbor Light Ave<br />Boulder, CO 80301</p>
+    </div>
+
+    <div class="site-footer__col">
+      <p class="eyebrow">Follow</p>
+      <a href="#" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" target="_blank" rel="noopener">X / Twitter</a>
+    </div>
+  </div>
+
+  <div class="site-footer__bottom">
+    <p>&copy; <%= new Date().getFullYear() %> Solstice Solar, Inc. All rights reserved.</p>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <span>Back to top</span>
+    </button>
+  </div>
+</footer>
